@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="../../Core/Bale.Service/Bale.Service.csproj" />
+    <ProjectReference Include="../../Infrastructure/Bale.Data/Bale.Data.csproj" />
+    <ProjectReference Include="../../Infrastructure/Bale.Dto/Bale.Dto.csproj" />
+    <ProjectReference Include="../../Infrastructure/Bale.Infra/Bale.Infra.csproj" />
+    <EmbeddedResource Include="Features/MiniApp/Assets/*" LogicalName="Bale.MiniAppHost.Assets.%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

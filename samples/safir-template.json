@@ -1,0 +1,12 @@
+{
+  "request_id": "dry-run-template-example",
+  "bot_id": 17,
+  "phone_number": "09000000000",
+  "message_data": {
+    "is_secure": true,
+    "template_message": {
+      "template_id": "DEMO_TEMPLATE",
+      "text_fields": { "name": "Demo" }
+    }
+  }
+}

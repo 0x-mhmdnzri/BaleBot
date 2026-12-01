@@ -1,0 +1,14 @@
+**/bin/
+**/obj/
+.bale/
+.local/
+downloads/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.poll.lock
+.env
+.env.*
+!.env.example
+appsettings.local.json
+*.user

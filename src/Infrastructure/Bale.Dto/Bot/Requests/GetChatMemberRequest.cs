@@ -1,0 +1,13 @@
+using System.Text.Json;
+using System.Text.Json.Serialization;
+
+namespace Bale.Client;
+
+public sealed record GetChatMemberRequest
+{
+    [JsonPropertyName("chat_id")]
+    public required StringOrInteger ChatId { get; init; }
+
+    [JsonPropertyName("user_id")]
+    public required long UserId { get; init; }
+}

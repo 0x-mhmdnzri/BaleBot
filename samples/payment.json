@@ -1,0 +1,5 @@
+{
+  "title": "Sample purchase",
+  "description": "Wallet test example",
+  "prices": [{ "label": "Item", "amount": 1200 }]
+}

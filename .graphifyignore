@@ -1,0 +1,10 @@
+.env
+.env.*
+secret/
+auth-keys/
+archive-original/
+.agents/
+.claude/
+.codex/
+**/bin/
+**/obj/

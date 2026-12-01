@@ -1,0 +1,12 @@
+:root { color-scheme: light dark; font: 16px system-ui, sans-serif; }
+body { margin: 0; background: var(--app-bg, Canvas); color: var(--app-text, CanvasText); }
+main { max-width: 46rem; margin: auto; padding: 1.25rem; }
+h1 { font-size: clamp(1.5rem, 5vw, 2rem); margin-block: 0 .4rem; }
+h2 { font-size: 1.1rem; margin-block: 0 .75rem; }
+section { padding: 1rem; margin-block: 1rem; border: 1px solid currentColor; border-radius: .6rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(9rem,1fr)); gap: .55rem; }
+button, input { font: inherit; min-height: 2.75rem; border: 1px solid currentColor; border-radius: .3rem; padding: .3rem .6rem; }
+button:enabled { color: var(--app-button-text, ButtonText); background: var(--app-button, ButtonFace); cursor: pointer; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+label { display: block; margin-bottom: .35rem; }
+#order { max-width: 100%; box-sizing: border-box; margin: 0 .5rem .5rem 0; }

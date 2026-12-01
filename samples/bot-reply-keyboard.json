@@ -1,0 +1,10 @@
+{
+  "chat_id": 17,
+  "text": "Choose a button",
+  "reply_markup": {
+    "keyboard": [
+      ["سلام"],
+      [{ "text": "Contact", "request_contact": true }, { "text": "Location", "request_location": true }]
+    ]
+  }
+}

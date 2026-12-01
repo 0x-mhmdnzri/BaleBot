@@ -1,0 +1,15 @@
+{
+  "event": "bale.message.received",
+  "update_id": 3,
+  "message_id": 3,
+  "sent_at_unix": 1796128417,
+  "kind": "message",
+  "sender": {
+    "id": 2110238100,
+    "is_bot": false,
+    "first_name": "آقای بوداهه",
+    "last_name": ""
+  },
+  "chat": { "id": 2110238100, "type": "private", "first_name": "آقای بوداهه" },
+  "text": "سلام خوشگلم"
+}

@@ -1,0 +1,25 @@
+using System.Text.Json;
+using System.Text.Json.Serialization;
+
+namespace Bale.Client;
+
+public sealed record SendVoiceRequest
+{
+    [JsonPropertyName("chat_id")]
+    public required StringOrInteger ChatId { get; init; }
+
+    [JsonPropertyName("voice")]
+    public required string Voice { get; init; }
+
+    [JsonPropertyName("caption")]
+    public string? Caption { get; init; }
+
+    [JsonPropertyName("reply_to_message_id")]
+    public long? ReplyToMessageId { get; init; }
+
+    [JsonPropertyName("reply_markup")]
+    public KeyboardMarkup? ReplyMarkup { get; init; }
+
+    [JsonPropertyName("message_thread_id")]
+    public long? MessageThreadId { get; init; }
+}

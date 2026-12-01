@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" PrivateAssets="all" />
+    <ProjectReference Include="../../src/Infrastructure/Bale.Infra/Bale.Infra.csproj" />
+    <ProjectReference Include="../../src/Infrastructure/Bale.Dto/Bale.Dto.csproj" />
+    <ProjectReference Include="../../src/Infrastructure/Bale.Data/Bale.Data.csproj" />
+    <ProjectReference Include="../../src/Core/Bale.Service/Bale.Service.csproj" />
+    <ProjectReference Include="../../src/Hosts/Bale.MiniApp.Hosting/Bale.MiniApp.Hosting.csproj" />
+    <ProjectReference Include="../../src/Hosts/Bale.Console/Bale.Console.csproj" />
+    <None Update="Fixtures/bot-contracts.json" Link="bot-contracts.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

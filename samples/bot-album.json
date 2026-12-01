@@ -1,0 +1,7 @@
+{
+  "chat_id": 17,
+  "media": [
+    { "type": "photo", "media": "attach://photo_part", "caption": "سلام" },
+    { "type": "video", "media": "DEMO_VIDEO_FILE_ID" }
+  ]
+}

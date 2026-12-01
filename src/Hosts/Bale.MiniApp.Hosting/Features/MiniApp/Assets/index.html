@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bale Mini App Workbench</title>
+  <script src="https://tapi.bale.ai/miniapp.js"></script>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Bale Mini App Workbench</h1>
+    <p id="platform" role="status">Checking the Bale client…</p>
+    <section>
+      <h2>Native controls</h2>
+      <div id="actions" class="grid"></div>
+    </section>
+    <section>
+      <h2>Payment</h2>
+      <label for="order">Order ID</label>
+      <input id="order" maxlength="128" autocomplete="off">
+      <button id="pay" disabled>Open wallet invoice</button>
+    </section>
+    <p id="result" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>

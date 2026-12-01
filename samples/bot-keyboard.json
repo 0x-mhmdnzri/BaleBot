@@ -1,0 +1,17 @@
+{
+  "chat_id": 17,
+  "text": "سلام",
+  "reply_markup": {
+    "inline_keyboard": [
+      [
+        { "text": "Open", "url": "https://docs.bale.ai", "style": "primary" },
+        { "text": "Copy", "copy_text": { "text": "demo" } },
+        { "text": "Unavailable", "disabled": {} }
+      ],
+      [
+        { "text": "Callback", "callback_data": "example" },
+        { "text": "Mini App", "web_app": { "url": "https://example.test/mini" } }
+      ]
+    ]
+  }
+}

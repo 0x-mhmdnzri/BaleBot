@@ -1,0 +1,6 @@
+{
+  "commands": [
+    { "command": "start", "description": "شروع" },
+    { "command": "help", "description": "راهنما" }
+  ]
+}
