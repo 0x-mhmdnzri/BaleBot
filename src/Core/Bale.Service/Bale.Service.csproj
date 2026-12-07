@@ -1,7 +1,0 @@
-<Project Sdk="Microsoft.NET.Sdk">
-  <ItemGroup>
-    <ProjectReference Include="../../Infrastructure/Bale.Data/Bale.Data.csproj" />
-    <ProjectReference Include="../../Infrastructure/Bale.Dto/Bale.Dto.csproj" />
-    <ProjectReference Include="../../Infrastructure/Bale.Infra/Bale.Infra.csproj" />
-  </ItemGroup>
-</Project>

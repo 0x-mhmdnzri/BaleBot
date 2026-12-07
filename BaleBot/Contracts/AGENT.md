@@ -1,7 +1,9 @@
 # Bale.Dto — Request/response records and validation resources
 
+These contracts and resources now compile into the `BaleBot` library. Keep the public namespaces and the English and Persian resource names stable.
+
 Owns the HTTP contract: request and response records, plus the `ValidationMessages` resources. The global rules in the
-root [AGENTS.md](../../../AGENTS.md) always apply.
+root [AGENTS.md](../../AGENTS.md) always apply.
 
 ## Placement
 

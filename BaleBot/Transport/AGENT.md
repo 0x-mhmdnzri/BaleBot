@@ -1,7 +1,9 @@
 # Bale.Infra — Cross-cutting infrastructure
 
+This module now compiles into the `BaleBot` library and owns the HTTP clients under `Clients/`. The Serilog, PostgreSQL, and Web API rules below describe the original template.
+
 Owns code that any layer may use: helpers, static extension classes, and logging (Serilog with its PostgreSQL sink). The
-global rules in the root [AGENTS.md](../../../AGENTS.md) always apply.
+global rules in the root [AGENTS.md](../../AGENTS.md) always apply.
 
 ## Placement and dependencies
 

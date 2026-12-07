@@ -1,6 +1,0 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
-  <ItemGroup>
-    <ProjectReference Include="../../Core/Bale.Service/Bale.Service.csproj" />
-    <ProjectReference Include="../Bale.MiniApp.Hosting/Bale.MiniApp.Hosting.csproj" />
-  </ItemGroup>
-</Project>

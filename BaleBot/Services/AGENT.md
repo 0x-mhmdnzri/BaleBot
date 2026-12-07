@@ -1,6 +1,8 @@
 # Bale.Service — Business services
 
-Owns business rules and data access for each operation. The global rules in the root [AGENTS.md](../../../AGENTS.md)
+This module now compiles into the `BaleBot` library. References below to Scrutor, EF Core, and the original Web API host describe the template those components came from.
+
+Owns business rules and data access for each operation. The global rules in the root [AGENTS.md](../../AGENTS.md)
 always apply (model approval, ask-before-deciding, English naming, changed-files list).
 
 ## Placement and dependencies

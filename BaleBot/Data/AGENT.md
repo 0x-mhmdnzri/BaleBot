@@ -1,7 +1,9 @@
 # Bale.Data — DbContext, entities, schema
 
+This module now compiles into the `BaleBot` library and owns the SQLite state under `Storage/`. The EF Core and PostgreSQL rules below describe the original template. The model approval rule applies to this module.
+
 Owns the EF Core `BaleDbContext`, entity classes with attribute mappings and EF Core migrations. The
-global rules in the root [AGENTS.md](../../../AGENTS.md) always apply.
+global rules in the root [AGENTS.md](../../AGENTS.md) always apply.
 
 ## Do-not-touch
 
