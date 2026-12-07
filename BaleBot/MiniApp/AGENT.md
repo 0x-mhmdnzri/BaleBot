@@ -1,6 +1,6 @@
 # Bale.MiniApp.Hosting | Shared web host
 
-Follow the [project instructions](../../../AGENTS.md).
+Follow the [project instructions](../../AGENTS.md).
 
 - Keep composition in `Hosting`, session and invoice endpoints and assets under `Features/MiniApp`, and webhook intake and worker hosting under `Features/Webhooks`.
 - Keep endpoints thin. Delegate signature checks and wallet behavior to the relevant service and durable state to `Bale.Data`.

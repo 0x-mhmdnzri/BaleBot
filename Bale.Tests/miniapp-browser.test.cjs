@@ -4,7 +4,7 @@ const path = require("node:path");
 const test = require("node:test");
 const { runInNewContext } = require("node:vm");
 
-const source = readFileSync(path.join(__dirname, "../src/Hosts/Bale.MiniApp.Hosting/Features/MiniApp/Assets/app.js"), "utf8");
+const source = readFileSync(path.join(__dirname, "../BaleBot/MiniApp/Features/MiniApp/Assets/app.js"), "utf8");
 
 function run(webApp) {
     const controls = [];

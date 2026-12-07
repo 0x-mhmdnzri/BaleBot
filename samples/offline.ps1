@@ -3,7 +3,7 @@ $root = Split-Path -Parent $PSScriptRoot
 Push-Location $root
 try {
     function Invoke-Bale {
-        dotnet run --project src/Hosts/Bale.Console --no-build -- @args
+        dotnet run --project Bale.Console --no-build -- @args
         if ($LASTEXITCODE -ne 0) { throw "Bale exited with code $LASTEXITCODE." }
     }
     Invoke-Bale demo

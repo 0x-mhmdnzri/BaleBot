@@ -12,3 +12,5 @@ downloads/
 !.env.example
 appsettings.local.json
 *.user
+/graphify-out/
+/artifacts/

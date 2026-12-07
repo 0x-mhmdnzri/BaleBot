@@ -1,6 +1,0 @@
-<Project Sdk="Microsoft.NET.Sdk">
-  <ItemGroup>
-    <ProjectReference Include="../Bale.Dto/Bale.Dto.csproj" />
-    <ProjectReference Include="../Bale.Infra/Bale.Infra.csproj" />
-  </ItemGroup>
-</Project>

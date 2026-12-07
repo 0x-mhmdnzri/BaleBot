@@ -1,7 +1,13 @@
-# Bale.WebApi — HTTP host and composition root
+# Bale.Console — Console entry point
+
+Follow the [project instructions](../AGENTS.md). Keep startup and cancellation in `Program.cs`, commands in `Features/Workbench`, and reusable API and workflow code in `BaleBot`. Keep credentials out of arguments, output, and diagnostics. Verify CLI changes with the offline demo and relevant integration tests.
+
+## Legacy Web API template
+
+The following rules document the original Web API template and apply to that template.
 
 The only executable project. It owns controllers, the HTTP pipeline, Swagger and the composition of all libraries. The
-global rules in the root [AGENTS.md](../../../AGENTS.md) always apply.
+global rules in the root [AGENTS.md](../AGENTS.md) always apply.
 
 ## Placement and dependencies
 

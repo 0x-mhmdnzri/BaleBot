@@ -6,5 +6,7 @@ archive-original/
 .agents/
 .claude/
 .codex/
+.local/
+artifacts/
 **/bin/
 **/obj/
